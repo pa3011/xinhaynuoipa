@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hồ Sơ Xin Được Nuôi Dễ Thương 🎀</title>
+    
+    <style>
+        /* Màu Hồng Chủ Đạo: #ffc0cb (Light Pink), #ff69b4 (Hot Pink) */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ffeef2; /* Nền hồng siêu nhạt */
+            color: #4a4a4a;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            background-color: #ff69b4; /* Hồng đậm nổi bật */
+            color: white;
+            padding: 30px 0;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(255, 105, 180, 0.3);
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin: 0;
+        }
+        
+        .slogan {
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-top: 10px;
+            color: #fff; /* Màu trắng cho slogan nổi bật */
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+            padding: 5px 0;
+            background-color: rgba(216, 27, 96, 0.7); /* Màu hồng sẫm trong suốt để làm nền */
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 5px;
+        }
+
+        #profile-card {
+            background-color: white;
+            margin: 40px 20px;
+            padding: 40px;
+            border-radius: 25px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            max-width: 650px;
+            text-align: center;
+            border: 3px dashed #ffc0cb; /* Viền nét đứt màu hồng nhạt */
+        }
+
+        #profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 7px solid #ffc0cb;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        h2, h3 {
+            color: #ff69b4; /* Hồng đậm */
+        }
+        
+        .status-tag {
+            background-color: #ffc0cb; /* Hồng nhạt */
+            color: #d81b60; /* Hồng sẫm */
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+        }
+
+        ul, ol {
+            text-align: left;
+            margin: 0 auto 25px;
+            padding-left: 30px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .stats-tracker {
+            background-color: #fce4ec; /* Hồng rất nhạt cho box thống kê */
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 30px;
+        }
+
+        #days-count {
+            font-size: 4em;
+            color: #d81b60; /* Hồng sẫm cho số liệu */
+            font-weight: 900;
+        }
+
+        #adopt-btn {
+            background-color: #ff69b4; 
+            color: white;
+            border: none;
+            padding: 18px 35px;
+            font-size: 1.3em;
+            border-radius: 30px;
+            cursor: pointer;
+            margin-top: 30px;
+            transition: background-color 0.3s, transform 0.1s;
+            text-transform: uppercase;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        #adopt-btn:hover {
+            background-color: #d81b60; /* Hồng sẫm hơn khi rê chuột */
+            transform: scale(1.05);
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 20px 0;
+            width: 100%;
+            text-align: center;
+            background-color: #ffc0cb;
+            color: #4a4a4a;
+        }
+
+        .bio-table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+        }
+        .bio-table td {
+            padding: 10px;
+            border-bottom: 1px dashed #ffc0cb;
+            text-align: left;
+        }
+        .bio-table td:first-child {
+            font-weight: bold;
+            width: 40%;
+            color: #ff69b4;
+        }
+
+        .fun-question {
+            font-size: 1.3em;
+            color: #d81b60;
+            font-weight: bold;
+            margin-top: 25px;
+            padding: 10px;
+            border: 2px solid #d81b60;
+            border-radius: 10px;
+            background-color: #fce4ec;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🎀 Hồ Sơ Dễ Thương Cần Chủ Nuôi 🎀</h1>
+        <p class="slogan">HÃY NHẬN NUÔI TÔI, chi phí thấp, lợi nhuận cao</p>
+        <p>Tìm kiếm Người Hỗ Trợ Có Lòng Hảo Tâm và Tài Khoản Dư Dả</p>
+    </header>
+
+    <main>
+        <section id="profile-card">
+            <img src="https://via.placeholder.com/180/ff69b4/ffffff?text=MY+PIC" alt="Ảnh ứng viên đáng nuôi" id="profile-img">
+            
+            <h2>Tên Ứng Viên: Nguyễn Phương Anh</h2>
+            <p class="status-tag">Tình trạng: 💖 SẴN SÀNG ĐỂ ĐƯỢC CƯNG CHIỀU 💖</p>
+            
+            <h3>Thông Tin Cá Nhân "Đáng Nuôi":</h3>
+            <table class="bio-table">
+                <tr>
+                    <td>Cân nặng</td>
+                    <td>54 kg</td>
+                </tr>
+                <tr>
+                    <td>Chiều cao</td>
+                    <td>1m62</td>
+                </tr>
+                <tr>
+                    <td>Sở thích</td>
+                    <td>Ngủ, ăn, và đọc sách (theo thứ tự ưu tiên)</td>
+                </tr>
+            </table>
+
+            <h3>🎁 Lợi Ích Tuyệt Vời Của Việc "Nuôi" Tôi:</h3>
+            <ul>
+                <li>Khả năng **Ăn hộ, Ngủ hộ** (Giúp bạn giảm bớt gánh nặng sinh hoạt).</li>
+                <li>Nhiệm vụ **Mua vui, Nói chuyện, Tâm sự** (Nâng cao chất lượng tinh thần).</li>
+                <li>Tôi là một người biết lắng nghe (nhất là khi bạn đang than phiền về công việc).</li>
+                <li>Cung cấp năng lượng tích cực (khi không đói).</li>
+            </ul>
+
+            <h3>📜 Lời Hứa Lớn Từ Ứng Viên:</h3>
+            <ol>
+                <li>**Sao kê đầy đủ** kèm bằng chứng rõ ràng (minh bạch trong chi tiêu).</li>
+                <li>Sẵn sàng hỗ trợ **Mọi lúc Mọi nơi** (Trách nhiệm cao).</li>
+            </ol>
+
+            <div class="fun-question">
+                ❓ **BẠN CÓ ĐANG THỪA TIỀN KHÔNG? BẠN CẦN NGƯỜI TIÊU HỘ!** </div>
+
+            <div class="stats-tracker">
+                <h3>Thống Kê Khẩn Cấp:</h3>
+                <p>Số Ngày Khổ Sở Chưa Được Nuôi:</p>
+                <div id="days-count">0</div>
+            </div>
+
+            <button id="adopt-btn">NHẬN NUÔI TÔI NGAY LẬP TỨC!</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Để nhận nuôi, vui lòng liên hệ qua email: [NHẬP EMAIL CỦA BẠN] &copy; Dự Án Tìm Kiếm Chủ Nuôi</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // 1. Chức năng Đếm Ngày
+            // ĐỔI NGÀY NÀY THÀNH NGÀY BẮT ĐẦU BẠN MUỐN ĐẾM
+            const startDate = new Date('2025-01-01'); 
+            const today = new Date();
+
+            const timeDifference = today.getTime() - startDate.getTime();
+            // Lấy giá trị tuyệt đối để tránh số âm
+            const daysDifference = Math.abs(Math.floor(timeDifference / (1000 * 3600 * 24)));
+
+            document.getElementById('days-count').textContent = daysDifference;
+
+            // 2. Chức năng Nút Nhận Nuôi
+            const adoptButton = document.getElementById('adopt-btn');
+            
+            adoptButton.addEventListener('click', function() {
+                // ĐỔI EMAIL VÀ NỘI DUNG NÀY
+                const emailToContact = '[NHẬP EMAIL CỦA BẠN]'; 
+                
+                alert(`💖 YÊU CẦU ĐÃ ĐƯỢC TIẾP NHẬN! 💖\n\nBạn là người có gu tuyệt vời! Hãy gửi email ngay lập tức tới địa chỉ:\n\n${emailToContact}\n\nđể hoàn tất thủ tục chuyển khoản tháng đầu tiên!`);
+                
+                adoptButton.textContent = 'CHỜ ĐỢI EMAIL CỦA BẠN...';
+                adoptButton.style.backgroundColor = '#d81b60'; // Màu hồng sẫm sau khi nhấn
+            });
+        });
+    </script>
+</body>
+</html>
